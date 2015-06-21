@@ -1,22 +1,23 @@
 ## User
 
-|column|type  |unique|
-|:-----|:-----|:-----|
-|name  |string||
-|||
+|column|type  |key|description|
+|:-----|:-----|:-:|:----------|
+|name  |string|   ||
+||||
 
 ## Practice
 
-|column |type   |unique|
-|:------|:------|:-----|
-|user_id|integer||
-|title  |string ||
+|column |type   |key|description  |
+|:------|:------|:-:|:------------|
+|user_id|integer|   |             |
+|title  |string |   |目標/習慣の名前|
+|unit   |string |   |単位         |
 
 ## DailyProgress
 
-|column      |type   |unique|
-|:-----------|:------|:-----|
-|practice_id |integer||
-|date        |date   ||
-|goal        |integer||
-|progress    |integer||
+|column      |type   |key|description|
+|:-----------|:------|:-:|:----------|
+|practice_id |integer| * |           |
+|done_at     |date   | * |いつの進捗か |
+|goal        |integer|   |達成目標    |
+|progress    |integer|   |実際の進捗  | 
