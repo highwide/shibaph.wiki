@@ -1,8 +1,22 @@
+## User
+
+|column|type  |unique|
+|:-----|:-----|:-----|
+|name  |string||
+|||
+
 ## Practice
-* title
+
+|column |type   |unique|
+|:------|:------|:-----|
+|user_id|integer||
+|title  |string ||
 
 ## DailyProgress
-* practice_id
-* date
-* goal
-* progress
+
+|column      |type   |unique|
+|:-----------|:------|:-----|
+|practice_id |integer||
+|date        |date   ||
+|goal        |integer||
+|progress    |integer||
